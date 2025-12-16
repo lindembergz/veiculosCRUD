@@ -1,0 +1,22 @@
+2025-12-16 17:13:08.660 -03:00 [INF]  - Iniciando VeiculoApi...
+2025-12-16 17:13:09.100 -03:00 [INF]  - VeiculoApi iniciada com sucesso
+2025-12-16 17:13:09.213 -03:00 [INF] Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5156
+2025-12-16 17:13:09.219 -03:00 [INF] Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+2025-12-16 17:13:09.222 -03:00 [INF] Microsoft.Hosting.Lifetime - Hosting environment: Development
+2025-12-16 17:13:09.224 -03:00 [INF] Microsoft.Hosting.Lifetime - Content root path: C:\Lindemberg\Projetos\Veiculos\src\VeiculoApi.WebApi
+2025-12-16 17:13:35.864 -03:00 [INF] Serilog.AspNetCore.RequestLoggingMiddleware - HTTP GET /swagger/index.html responded 200 in 167.8739 ms
+2025-12-16 17:13:36.458 -03:00 [INF] Serilog.AspNetCore.RequestLoggingMiddleware - HTTP GET /swagger/v1/swagger.json responded 200 in 250.5284 ms
+2025-12-16 17:13:43.407 -03:00 [WRN] Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
+2025-12-16 17:13:43.493 -03:00 [WRN] LuckyPennySoftware.MediatR.License - You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2025-12-16 17:13:43.662 -03:00 [DBG] VeiculoApi.Application.Behaviors.ValidacaoBehavior - Validando AdicionarVeiculoCommand com 1 validador(es)
+2025-12-16 17:13:43.716 -03:00 [DBG] VeiculoApi.Application.Behaviors.ValidacaoBehavior - Validação bem-sucedida para AdicionarVeiculoCommand
+2025-12-16 17:13:44.235 -03:00 [INF] VeiculoApi.Application.Handlers.AdicionarVeiculoHandler - Iniciando criação de veículo {"Descricao":"string","Marca":"Toyota","Modelo":"string","Opcionais":"string","Valor":0,"$type":"AdicionarVeiculoCommand"}
+2025-12-16 17:13:44.302 -03:00 [DBG] VeiculoApi.Infra.Repository.VeiculoRepository - Adicionando veículo ao banco de dados. Id: "979ffde5-ab56-48fc-87a1-81756e17b71c"
+2025-12-16 17:13:45.215 -03:00 [DBG] VeiculoApi.Infra.Repository.VeiculoRepository - Veículo adicionado com sucesso. Id: "979ffde5-ab56-48fc-87a1-81756e17b71c"
+2025-12-16 17:13:45.228 -03:00 [INF] VeiculoApi.Application.Handlers.AdicionarVeiculoHandler - Veículo criado com sucesso. Id: "979ffde5-ab56-48fc-87a1-81756e17b71c"
+2025-12-16 17:13:45.321 -03:00 [INF] Serilog.AspNetCore.RequestLoggingMiddleware - HTTP POST /api/Veiculos responded 201 in 1924.5880 ms
+2025-12-16 17:14:12.486 -03:00 [DBG] VeiculoApi.Application.Behaviors.ValidacaoBehavior - Nenhum validador encontrado para ListarVeiculosQuery
+2025-12-16 17:14:12.495 -03:00 [DBG] VeiculoApi.Application.Handlers.ListarVeiculosHandler - Listando todos os veículos
+2025-12-16 17:14:12.501 -03:00 [DBG] VeiculoApi.Infra.Repository.VeiculoRepository - Buscando todos os veículos
+2025-12-16 17:14:12.984 -03:00 [INF] VeiculoApi.Application.Handlers.ListarVeiculosHandler - Listagem concluída. Total de veículos: 1
+2025-12-16 17:14:12.995 -03:00 [INF] Serilog.AspNetCore.RequestLoggingMiddleware - HTTP GET /api/Veiculos responded 200 in 520.8259 ms
